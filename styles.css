@@ -1,0 +1,16 @@
+/* Easy Not Interested — tweet action button */
+
+/* Hover highlight: orange-red tint matching the "angry" theme */
+button[data-testid="eni-not-interested"]:hover > div {
+  color: rgb(244, 33, 46) !important;
+}
+
+button[data-testid="eni-not-interested"]:hover
+  .r-xoduu5.r-1p0dtai {
+  background-color: rgba(244, 33, 46, 0.1) !important;
+}
+
+button[data-testid="eni-not-interested"]:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
