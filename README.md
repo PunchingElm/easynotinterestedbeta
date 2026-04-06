@@ -13,7 +13,7 @@ A Chrome extension that adds a one-click **"Not Interested"** button to every tw
 ## Install
 
 ### Chrome Web Store
-*(Coming soon)*
+https://chromewebstore.google.com/detail/easy-not-interested-for-x/omljnfbacgcbobeelhbobcndeanojfje
 
 ### Manual / Developer
 1. Clone this repo
